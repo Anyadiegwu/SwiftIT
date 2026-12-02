@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: swiftit
+      POSTGRES_PASSWORD: swiftit
+      POSTGRES_DB: swiftit
+    ports:
+      - "5432:5432"
+    volumes:
+      - swiftit-postgres:/var/lib/postgresql/data
+
+volumes:
+  swiftit-postgres:
